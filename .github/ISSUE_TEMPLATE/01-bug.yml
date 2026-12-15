@@ -1,0 +1,69 @@
+name: 报告游戏问题
+description: 遇到卡顿、画面异常、按键冲突、存档或联机问题时选这里。
+title: "[问题] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢试玩《潮生群岛》！请把现象写进标题，每次提交一个问题。
+        **内容公开可见。** 请勿填写密码、邀请码或个人信息，也请勿上传完整存档。
+  - type: dropdown
+    id: edition
+    attributes:
+      label: 你用的是哪个版本？
+      options:
+        - 玩家版（解压后双击 HTML）
+        - 联机部署版（通过网址进入）
+        - 不确定
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: 你用的是什么浏览器？
+      options:
+        - Chrome
+        - Edge
+        - Firefox
+        - Safari
+        - 聊天软件内置浏览器
+        - 其他或不确定
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 设备、系统和游戏版本（选填）
+      description: 知道多少写多少。找不到版本号时，写下载日期也可以。
+      placeholder: 例如 Windows 11 电脑，键盘鼠标，周五下载的玩家版
+  - type: textarea
+    id: steps
+    attributes:
+      label: 出现问题前，你做了什么？
+      description: 可以按顺序写下操作、用到的按键或当时所在的位置。想不起来时写个大概也行。
+      placeholder: |
+        1. 进入生存模式，走到码头
+        2. 按住 Ctrl 潜行
+        3. 再按 W 向前走
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际发生了什么？
+      description: 如果知道出现频率，也请顺手写一下。
+      placeholder: 每次这样操作，浏览器都会关闭游戏标签页。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你希望发生什么？（选填）
+      placeholder: 角色保持潜行并向前移动。
+  - type: textarea
+    id: media
+    attributes:
+      label: 截图、短视频或补充说明（选填）
+      description: 可以拖入或粘贴图片。上传前请裁掉聊天窗口，遮住昵称、头像、邮箱、邀请码和地址栏。

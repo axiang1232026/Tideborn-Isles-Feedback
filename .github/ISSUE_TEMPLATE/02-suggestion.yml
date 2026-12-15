@@ -1,0 +1,42 @@
+name: 提出玩法建议
+description: 想改进操作、画面、建造、探索或多人玩法时选这里。
+title: "[建议] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你为《潮生群岛》出主意！请用一句话写标题，再描述你希望怎样玩。
+        **内容公开可见。** 请勿填写个人信息、密码或邀请码。
+  - type: dropdown
+    id: edition
+    attributes:
+      label: 建议适用于哪个版本？
+      options:
+        - 玩家版（解压后双击 HTML）
+        - 联机部署版（通过网址进入）
+        - 两个版本都适用
+        - 不确定
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 你希望在哪种情况下有所改进？
+      placeholder: 夜里和朋友从不同方向回港时，很难辨认各自的码头。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你希望游戏增加或改变什么？
+      description: 写下你想要的体验就行，不需要懂编程。
+      placeholder: 希望可以给码头挂上自选图案的旗子，远远就能认出自己的家。
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 草图、截图或补充说明（选填）
+      description: 上传前请裁掉聊天窗口，遮住昵称、头像、邮箱、邀请码和地址栏。请勿上传完整存档。
